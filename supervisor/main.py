@@ -10,6 +10,8 @@ from shared.models import RequestPayload, RequestResponse, User
 from supervisor import registry, memory_manager, auth, routing
 from supervisor.worker_client import forward_to_agent
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO)
 _logger = logging.getLogger(__name__)
 
